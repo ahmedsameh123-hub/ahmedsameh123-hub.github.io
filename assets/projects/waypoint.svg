@@ -40,7 +40,7 @@
       <text x="588" y="276" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">REST API</text>
       <text x="376" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">FastAPI Service</text>
       <text x="376" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Validated REST endpoints</text>
-      <text x="376" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">/trips/suggest & /nearby</text>
+      <text x="376" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">/trips/suggest &amp; /nearby</text>
     </g><path d="M 604 312 L 644 312" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="644" cy="312" r="4.5" fill="#10b981"/><g>
       <rect x="644" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.5"/>
       <rect x="644" y="250" width="6" height="125" rx="3" fill="#f43f5e"/>
@@ -54,7 +54,7 @@
       <text x="1120" y="276" text-anchor="end" fill="#a855f7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">MCP</text>
       <text x="946" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">MCP Server</text>
       <text x="946" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">TypeScript AI tool bridge</text>
-      <text x="946" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Docker & CI ready</text>
+      <text x="946" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Docker &amp; CI ready</text>
     </g><g>
       <rect x="64" y="420" width="1072" height="140" rx="16" fill="#111c33" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.5"/>
       <rect x="64" y="420" width="6" height="140" rx="3" fill="#06b6d4"/>

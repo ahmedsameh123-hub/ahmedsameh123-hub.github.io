@@ -60,7 +60,7 @@
       <rect x="64" y="390" width="6" height="184" rx="3" fill="#f59e0b"/>
       <text x="1120" y="416" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">CRAG LOOP</text>
       <text x="86" y="426" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Zero-Hallucination Local Knowledge Guardrail</text>
-      <text x="86" y="454" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Strict local-only retrieval across lion, tiger, monkey, giraffe & zebra fact sheets — refuses ungrounded claims</text>
-      <text x="86" y="476" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Cached multimodal embeddings & BLIP captions for fast repeat queries + Google Colab ready</text>
+      <text x="86" y="454" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Strict local-only retrieval across lion, tiger, monkey, giraffe &amp; zebra fact sheets — refuses ungrounded claims</text>
+      <text x="86" y="476" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Cached multimodal embeddings &amp; BLIP captions for fast repeat queries + Google Colab ready</text>
     </g>
 </svg>

@@ -25,13 +25,13 @@
   <rect x="64" y="64" width="290" height="34" rx="17" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
   <circle cx="84" cy="81" r="5" fill="#38bdf8"/>
   <text x="100" y="86" fill="#38bdf8" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">STATEFUL LANGGRAPH AGENT</text>
-  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Travel Buddy · Memory & HITL Agent</text>
-  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">DuckDuckGo + URL Scraping · Short-Term & Long-Term Memory · Human-in-the-Loop Interrupts</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Travel Buddy · Memory &amp; HITL Agent</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">DuckDuckGo + URL Scraping · Short-Term &amp; Long-Term Memory · Human-in-the-Loop Interrupts</text>
   <g>
       <rect x="64" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
       <rect x="64" y="250" width="6" height="125" rx="3" fill="#38bdf8"/>
       <text x="288" y="276" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">STATE</text>
-      <text x="86" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">User & Thread</text>
+      <text x="86" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">User &amp; Thread</text>
       <text x="86" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">MemorySaver checkpointer</text>
       <text x="86" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Multi-turn thread state</text>
     </g><path d="M 304 312 L 344 312" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="344" cy="312" r="4.5" fill="#38bdf8"/><g>
@@ -45,7 +45,7 @@
       <rect x="634" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
       <rect x="634" y="250" width="6" height="125" rx="3" fill="#10b981"/>
       <text x="858" y="276" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">TOOLS</text>
-      <text x="656" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Web & Scraper</text>
+      <text x="656" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Web &amp; Scraper</text>
       <text x="656" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">DuckDuckGo -> Wikipedia</text>
       <text x="656" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Live page text extraction</text>
     </g><path d="M 874 312 L 914 312" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="914" cy="312" r="4.5" fill="#10b981"/><g>
@@ -61,6 +61,6 @@
       <text x="1120" y="446" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ARCHITECTURE</text>
       <text x="86" y="456" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Cross-Thread Preference Memory</text>
       <text x="86" y="484" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Distinguishes ephemeral chat history (thread_id) from persistent user likes/dislikes (user_id) with Streamlit UI</text>
-      <text x="86" y="506" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Zero-key search tools + clean CLI & Streamlit interfaces</text>
+      <text x="86" y="506" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Zero-key search tools + clean CLI &amp; Streamlit interfaces</text>
     </g>
 </svg>
