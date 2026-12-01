@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <rect x="36" y="34" width="1128" height="607" rx="26" fill="#0b1220" fill-opacity="0.65" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="34" rx="17" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <circle cx="84" cy="81" r="5" fill="#38bdf8"/>
+  <text x="100" y="86" fill="#38bdf8" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">STATEFUL LANGGRAPH AGENT</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Travel Buddy · Memory & HITL Agent</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">DuckDuckGo + URL Scraping · Short-Term & Long-Term Memory · Human-in-the-Loop Interrupts</text>
+  <g>
+      <rect x="64" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="250" width="6" height="125" rx="3" fill="#38bdf8"/>
+      <text x="288" y="276" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">STATE</text>
+      <text x="86" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">User & Thread</text>
+      <text x="86" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">MemorySaver checkpointer</text>
+      <text x="86" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Multi-turn thread state</text>
+    </g><path d="M 304 312 L 344 312" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="344" cy="312" r="4.5" fill="#38bdf8"/><g>
+      <rect x="344" y="250" width="250" height="125" rx="16" fill="#111c33" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="344" y="250" width="6" height="125" rx="3" fill="#818cf8"/>
+      <text x="578" y="276" text-anchor="end" fill="#818cf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">GRAPH</text>
+      <text x="366" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Agent Router</text>
+      <text x="366" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Gemini tool binding</text>
+      <text x="366" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Custom append_unique reducer</text>
+    </g><path d="M 594 312 L 634 312" stroke="#818cf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="634" cy="312" r="4.5" fill="#818cf8"/><g>
+      <rect x="634" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="634" y="250" width="6" height="125" rx="3" fill="#10b981"/>
+      <text x="858" y="276" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">TOOLS</text>
+      <text x="656" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Web & Scraper</text>
+      <text x="656" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">DuckDuckGo -> Wikipedia</text>
+      <text x="656" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Live page text extraction</text>
+    </g><path d="M 874 312 L 914 312" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="914" cy="312" r="4.5" fill="#10b981"/><g>
+      <rect x="914" y="250" width="222" height="125" rx="16" fill="#111c33" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="914" y="250" width="6" height="125" rx="3" fill="#f59e0b"/>
+      <text x="1120" y="276" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">HITL</text>
+      <text x="936" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Human Review</text>
+      <text x="936" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">interrupt() approval gate</text>
+      <text x="936" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">InMemoryStore persistence</text>
+    </g><g>
+      <rect x="64" y="420" width="1072" height="140" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="420" width="6" height="140" rx="3" fill="#38bdf8"/>
+      <text x="1120" y="446" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ARCHITECTURE</text>
+      <text x="86" y="456" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Cross-Thread Preference Memory</text>
+      <text x="86" y="484" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Distinguishes ephemeral chat history (thread_id) from persistent user likes/dislikes (user_id) with Streamlit UI</text>
+      <text x="86" y="506" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Zero-key search tools + clean CLI & Streamlit interfaces</text>
+    </g>
+</svg>

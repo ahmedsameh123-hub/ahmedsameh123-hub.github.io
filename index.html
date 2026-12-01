@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060913">
+  <meta name="description" content="Ahmed Sameh Basuny — AI & Computer Vision Engineer specializing in real-time computer vision pipelines, multimodal RAG, LangGraph agents, FastAPI, and Flutter.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Sameh — AI & Computer Vision Engineer">
+  <meta property="og:description" content="Building real-time Computer Vision systems, multimodal RAG pipelines, and full-stack AI workflows.">
+  <meta property="og:url" content="https://ahmedsameh123-hub.github.io/">
+  <meta property="og:site_name" content="Ahmed Sameh · AI & Computer Vision Portfolio">
+  <meta property="og:image" content="https://ahmedsameh123-hub.github.io/assets/me.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="dark light">
+  <title>Ahmed Sameh — AI & Computer Vision Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Ahmed Sameh home">
+        <span class="brand-mark mono">AS</span>
+        <span>Ahmed Sameh</span>
+      </a>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">What I Build</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-cv-pill" href="assets/cv/Ahmed_Sameh_Basuny_CV.pdf" target="_blank" rel="noreferrer">CV PDF ↗</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle color theme">
+          <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="primary-nav" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy-block">
+          <span class="eyebrow">AI &amp; Computer Vision Engineer · Open to opportunities</span>
+          <h1>Ahmed Sameh<span class="gradient-text">.</span></h1>
+          <div class="hero-role">Real-Time Computer Vision, Multimodal RAG &amp; Agentic AI Systems.</div>
+          <p class="hero-copy">
+            Computer Science graduate specializing in Computer Vision (Galala University, 2026) and NTI Hire Ready graduate (540 hrs · 93%). I engineer end-to-end AI software — from multi-camera video directors and on-device pose estimation to grounded corrective RAG and production FastAPI &amp; Flutter applications.
+          </p>
+          <div class="availability">
+            <span class="status-pill"><span class="status-dot"></span>Available now</span>
+            <strong>El Shorouk, Cairo, Egypt</strong>
+            <span>Remote · Hybrid · On-site · Willing to relocate</span>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="assets/cv/Ahmed_Sameh_Basuny_CV.pdf" target="_blank" rel="noreferrer">View CV <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="assets/cv/Ahmed_Sameh_Portfolio_Complete.pdf" target="_blank" rel="noreferrer">Portfolio PDF <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-links" aria-label="Professional profiles">
+            <a href="https://www.linkedin.com/in/ahmedsameh115/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/ahmedsameh123-hub" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="mailto:ahmedbsameh.zo@gmail.com">ahmedbsameh.zo@gmail.com</a>
+          </div>
+
+          <aside class="companion" id="companion" aria-label="VisionCore AI sidekick" hidden>
+            <div class="companion-stage">
+              <button class="companion-pet" id="companion-pet" type="button" aria-label="Cycle VisionCore diagnostic readout" title="Tap for next engineering highlight">
+                <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <path d="M5 12V7h5M26 7h5v5M31 24v5h-5M10 29H5v-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+                  <rect x="11" y="12" width="14" height="12" rx="4" stroke="currentColor" stroke-width="2"/>
+                  <circle cx="15.5" cy="18" r="1.6" fill="currentColor"/>
+                  <circle cx="20.5" cy="18" r="1.6" fill="currentColor"/>
+                </svg>
+              </button>
+              <div class="companion-readout">
+                <div class="companion-tag mono" id="companion-tag">VISIONCORE · READY</div>
+                <p class="companion-msg" id="companion-message">Tap the scanner to inspect my live AI &amp; engineering highlights.</p>
+              </div>
+            </div>
+            <div class="companion-toolbar">
+              <span>VisionCore · Telemetry</span>
+              <button id="companion-next" type="button">Next insight</button>
+              <button id="companion-pause" type="button" aria-pressed="false">Pause</button>
+              <button id="companion-hide" type="button" aria-expanded="true">Hide</button>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero-visual" aria-label="Ahmed Sameh portrait and core specialties">
+          <div class="portrait-stage">
+            <div class="portrait-halo" aria-hidden="true"></div>
+            <img class="portrait" src="assets/me.jpeg" alt="Ahmed Sameh Basuny" fetchpriority="high" width="320" height="320">
+          </div>
+          <div class="portrait-labels">
+            <div class="orbit-chip chip-one"><span class="mono">CV</span> YOLO11 &amp; Pose</div>
+            <div class="orbit-chip chip-two"><span class="mono">RAG</span> Multimodal CRAG</div>
+            <div class="orbit-chip chip-three"><span class="mono">LLM</span> LangGraph Agents</div>
+            <div class="orbit-chip chip-four"><span class="mono">APP</span> FastAPI &amp; Flutter</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== METRICS STRIP ===== -->
+    <section class="metrics-bar" aria-label="Key career metrics">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <span class="metric-val mono">540h · 93%</span>
+          <span class="metric-lbl">NTI Hire Ready · CV &amp; LLM Engineering</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-val mono">85–92%</span>
+          <span class="metric-lbl">FramePilot Multi-Cam Speaker Coverage</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-val mono">8+ Systems</span>
+          <span class="metric-lbl">Shipped AI, Mobile &amp; Full-Stack Projects</span>
+        </div>
+        <div class="metric-item reveal">
+          <span class="metric-val mono">16 Certs</span>
+          <span class="metric-lbl">NVIDIA, AWS, Huawei, NTI, CIB &amp; ASU</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT & TOOLKIT ===== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow">About me</span>
+          <h2>Engineering AI pipelines that run reliably in the real world.</h2>
+          <p>
+            My focus is <strong>applied Computer Vision, multimodal retrieval, and agentic AI software</strong> backed by clean engineering discipline. Rather than stopping at notebook experiments, I package models into resumable GPU pipelines, on-device mobile inference, FastAPI microservices, and user-ready interfaces.
+          </p>
+          <p>
+            From leading and co-building <strong>FramePilot</strong> (an 8-stage multi-camera AI video director) and <strong>TrainMate</strong> (on-device BiLSTM + MediaPipe pose coach) to <strong>Zoo Multimodal CRAG</strong> and <strong>Wameed</strong>, my work connects research-grade AI directly to real workflows.
+          </p>
+          <div class="principles">
+            <div class="principle"><span>✓</span> Models connected to real product flows</div>
+            <div class="principle"><span>✓</span> Grounded retrieval &amp; source citations</div>
+            <div class="principle"><span>✓</span> Low-latency edge &amp; GPU execution</div>
+            <div class="principle"><span>✓</span> Resumable, observable architectures</div>
+          </div>
+        </div>
+
+        <div class="skill-panel reveal" aria-label="Technical toolkit">
+          <div class="skill-group">
+            <h3>Computer Vision &amp; Deep Learning</h3>
+            <div class="chips">
+              <span class="tag">YOLO11 / ByteTrack</span>
+              <span class="tag">MediaPipe Pose &amp; Face</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">TensorFlow / Keras</span>
+              <span class="tag">BiLSTM</span>
+              <span class="tag">TFLite Edge Inference</span>
+              <span class="tag">scikit-learn</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>LLMs, Agents &amp; Multimodal RAG</h3>
+            <div class="chips">
+              <span class="tag">LangGraph</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">Qwen3 &amp; Qwen3-VL</span>
+              <span class="tag">Gemini API</span>
+              <span class="tag">CLIP &amp; BLIP</span>
+              <span class="tag">Corrective RAG (CRAG)</span>
+              <span class="tag">bge-m3 Embeddings</span>
+              <span class="tag">Groq / faster-whisper</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Backend, Mobile &amp; Front-End</h3>
+            <div class="chips">
+              <span class="tag">Python</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Flutter &amp; Dart</span>
+              <span class="tag">SQLAlchemy &amp; SQLite</span>
+              <span class="tag">React</span>
+              <span class="tag">JavaScript ES6+</span>
+              <span class="tag">HTML5 &amp; CSS3</span>
+              <span class="tag">C / C++ &amp; SQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Data, Cloud &amp; Delivery</h3>
+            <div class="chips">
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Docker</span>
+              <span class="tag">FFmpeg</span>
+              <span class="tag">Streamlit</span>
+              <span class="tag">MCP (Model Context Protocol)</span>
+              <span class="tag">Linux / Ubuntu</span>
+              <span class="tag">AWS Foundations</span>
+              <span class="tag">Big Data / MapReduce</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Where I add value</span>
+          <h2>From vision research to deployable AI software.</h2>
+          <p class="section-intro">
+            Available for full-time, internship, contract, and freelance AI Engineering, Computer Vision, and Full-Stack roles.
+          </p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">CV</div>
+            <h3>Computer Vision &amp; Video AI</h3>
+            <p>Object detection, multi-object tracking, pose biomechanics, face/lip grounding, and automated multi-camera video pipelines.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">RAG</div>
+            <h3>Multimodal RAG Systems</h3>
+            <p>Unified text, image, and PDF retrieval with CLIP/BLIP embeddings, corrective LLM grading, query rewriting, and strict source citations.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">AG</div>
+            <h3>Agentic AI Workflows</h3>
+            <p>Stateful LangGraph agents with tool calling, persistent cross-thread memory, human-in-the-loop approval gates, and search/scraping.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">FS</div>
+            <h3>Full-Stack Product Delivery</h3>
+            <p>FastAPI REST backends, Flutter cross-platform mobile apps, interactive Streamlit/React UIs, Docker packaging, and MCP integrations.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Selected engineering work</span>
+          <h2>Production-minded systems with live running demos.</h2>
+          <p class="section-intro">
+            Click <strong>Watch Live Demo</strong> on featured builds to inspect real running software recordings prepared for recruiters and Wuzzuf.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all" type="button">All Projects (8)</button>
+          <button class="filter-btn" data-filter="cv" type="button">Computer Vision &amp; Edge AI</button>
+          <button class="filter-btn" data-filter="rag" type="button">Agents, LLMs &amp; RAG</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack, APIs &amp; Web</button>
+        </div>
+
+        <div class="projects-featured">
+          <!-- 1. FramePilot -->
+          <article class="project-card reveal" data-category="cv rag fullstack">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/framepilot.svg" alt="FramePilot 8-stage GPU multi-camera AI video director architecture" loading="lazy" width="1200" height="675">
+              <button class="demo-pill-overlay" type="button" data-video="assets/demos/01_FramePilot_AI_Video_Director_Demo.mp4" data-title="FramePilot — Live Studio & Pipeline Demo">▶ Watch Live Demo</button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Computer Vision · Agentic Video</span><span class="badge-accent">NTI Capstone · Team</span></div>
+              <h3>FramePilot · AI Multi-Camera Video Director</h3>
+              <p>Transforms 2–4 raw synchronized camera feeds into broadcast-ready edits with audio cross-correlation sync, active speaker grounding, bilingual Arabic/English captions, 16:9/9:16 highlights, Premiere/DaVinci XML exports, and an interactive Editor Agent.</p>
+              <p class="role"><strong>Engineering detail:</strong> Combines YOLO11/ByteTrack, MediaPipe face/lip movement, Silero VAD, pyannote, faster-whisper, PANNs, and Qwen3-VL with a Qwen3-8B + bge-m3 Editor Agent in a resumable 8-stage FastAPI/SQLite/FFmpeg pipeline (85–92% speaker coverage).</p>
+              <div class="chips">
+                <span class="tag">YOLO11 &amp; MediaPipe</span>
+                <span class="tag">Qwen3-VL &amp; Qwen3-8B</span>
+                <span class="tag">faster-whisper</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">FFmpeg</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmed-salama-ai/FramePilot" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+                <button class="action-demo" type="button" data-video="assets/demos/01_FramePilot_AI_Video_Director_Demo.mp4" data-title="FramePilot — Live Studio & Pipeline Demo">▶ Watch Demo Video</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. TrainMate -->
+          <article class="project-card reveal" data-category="cv fullstack">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/trainmate.svg" alt="TrainMate on-device BiLSTM pose tracking and Flutter architecture" loading="lazy" width="1200" height="675">
+              <button class="demo-pill-overlay" type="button" data-video="assets/demos/03_TrainMate_AI_Fitness_Demo.mp4" data-title="TrainMate — Flutter App, ML Pipeline & FastAPI Demo">▶ Watch Live Demo</button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Edge Computer Vision · Mobile</span><span class="badge-accent">Graduation Project · Team</span></div>
+              <h3>TrainMate · AI Smart Gym Assistant</h3>
+              <p>Full-stack AI fitness coach combining live phone-camera pose tracking, automatic exercise classification, finite-state-machine rep counting, real-time form fault alerts, MediaPipe before/after body comparison, and a context-aware bilingual AI coach.</p>
+              <p class="role"><strong>My contribution:</strong> Co-built the Flutter mobile app (Google ML Kit 33 landmarks + on-device TFLite BiLSTM inference over 22 features × 30 frames), ML training &amp; export pipeline, and backend hardening on FastAPI/SQLite.</p>
+              <div class="chips">
+                <span class="tag">Flutter &amp; Dart</span>
+                <span class="tag">BiLSTM · TFLite</span>
+                <span class="tag">ML Kit &amp; MediaPipe</span>
+                <span class="tag">FastAPI · JWT</span>
+                <span class="tag">Groq LLM</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmedsameh123-hub/TrainMate" target="_blank" rel="noreferrer">GitHub (Ahmed) ↗</a>
+                <a href="https://github.com/CSE-Graduation-Projects/GP-Group-06" target="_blank" rel="noreferrer">Team Repo ↗</a>
+                <button class="action-demo" type="button" data-video="assets/demos/03_TrainMate_AI_Fitness_Demo.mp4" data-title="TrainMate — Flutter App, ML Pipeline & FastAPI Demo">▶ Watch Demo Video</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Zoo Multimodal CRAG -->
+          <article class="project-card reveal" data-category="rag cv">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/zoo-crag.svg" alt="Zoo Multimodal Corrective RAG architecture" loading="lazy" width="1200" height="675">
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Multimodal RAG · Grounded AI</span><span class="badge-accent">NTI Project · Team</span></div>
+              <h3>Zoo Multimodal CRAG Assistant</h3>
+              <p>Multimodal question-answering assistant accepting plain text, images, and multi-image PDFs. Searches a shared CLIP/BLIP knowledge base and applies Gemini-powered Corrective RAG (CRAG) to grade retrieval quality and rewrite weak queries.</p>
+              <p class="role"><strong>Engineering detail:</strong> Handles text-to-text, text-to-image, and image-to-image retrieval in one cached CLIP embedding space with strict local grounding (explicitly refuses unsupported claims and cites source PDF pages).</p>
+              <div class="chips">
+                <span class="tag">CLIP &amp; BLIP</span>
+                <span class="tag">Corrective RAG</span>
+                <span class="tag">PyTorch</span>
+                <span class="tag">Transformers</span>
+                <span class="tag">Gemini</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmed-salama-ai/zoo-multimodal-crag" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Wameed -->
+          <article class="project-card reveal" data-category="fullstack rag">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/wameed.svg" alt="Wameed luxury digital invitations platform architecture" loading="lazy" width="1200" height="675">
+              <button class="demo-pill-overlay" type="button" data-video="assets/demos/02_Wameed_Digital_Invitations_Demo.mp4" data-title="Wameed (وميض) — Live Platform & Simulator Demo">▶ Watch Live Demo</button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Full-Stack Product · Commercial</span><span class="badge-private">Private Repo · Live Demo</span></div>
+              <h3>Wameed (وميض) · Luxury Digital Invitations Platform</h3>
+              <p>Production-ready Egyptian luxury digital invitations store featuring 12 JSON-configured templates, a real-time split-screen phone simulator via <code class="mono">postMessage</code>, bilingual RTL/LTR &amp; Dark/Light themes, interactive 3D wax-seal curtains, RSVP, guestbook, and scratch cards.</p>
+              <p class="role"><strong>Engineering detail:</strong> Hardened FastAPI + SQLite architecture with server-side price integrity, IDOR &amp; privacy isolation on public invite routes, InstaPay/e-Wallet verification workflow, admin audit logs, and an AI poetic wording assistant.</p>
+              <div class="chips">
+                <span class="tag">FastAPI</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Bilingual RTL/LTR</span>
+                <span class="tag">postMessage UI</span>
+                <span class="tag">AI Assistant</span>
+              </div>
+              <div class="project-actions">
+                <button class="action-demo" type="button" data-video="assets/demos/02_Wameed_Digital_Invitations_Demo.mp4" data-title="Wameed (وميض) — Live Platform & Simulator Demo">▶ Watch Demo Video</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="gallery-divider reveal">More selected projects</div>
+
+        <div class="projects-gallery">
+          <!-- 5. Travel Buddy Agent -->
+          <article class="project-card reveal" data-category="rag">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/travel-buddy.svg" alt="Travel Buddy LangGraph agent architecture" loading="lazy" width="1200" height="675">
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Agentic AI · LangGraph</span><span>Personal Project</span></div>
+              <h3>Travel Buddy · Memory &amp; HITL Agent</h3>
+              <p>LangGraph assistant that searches DuckDuckGo/Wikipedia, scrapes live web pages, separates short-term thread state (<code class="mono">MemorySaver</code>) from cross-thread user preferences (<code class="mono">InMemoryStore</code>), and pauses via <code class="mono">interrupt()</code> for human approval before saving preferences.</p>
+              <div class="chips">
+                <span class="tag">LangGraph</span>
+                <span class="tag">Gemini</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">HITL Interrupts</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmedsameh123-hub/travel-buddy-agent" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Waypoint Airport Finder -->
+          <article class="project-card reveal" data-category="fullstack rag">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/waypoint.svg" alt="Waypoint Airport Finder FastAPI, Streamlit and MCP architecture" loading="lazy" width="1200" height="675">
+              <button class="demo-pill-overlay" type="button" data-video="assets/demos/04_Waypoint_Airport_Finder_Demo.mp4" data-title="Waypoint Airport Finder — Streamlit & FastAPI Demo">▶ Watch Live Demo</button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>FastAPI · Streamlit · MCP</span><span>Personal Project</span></div>
+              <h3>Waypoint · Global Airport Finder &amp; MCP Server</h3>
+              <p>Zero-key aviation discovery platform powered by OurAirports open data. Provides a validated FastAPI REST API, an interactive Streamlit dashboard for trip shortlists &amp; radius search, Docker Compose setup, CI tests, and a TypeScript MCP server for AI clients.</p>
+              <div class="chips">
+                <span class="tag">FastAPI</span>
+                <span class="tag">Streamlit</span>
+                <span class="tag">MCP (TypeScript)</span>
+                <span class="tag">Docker &amp; CI</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmedsameh123-hub/waypoint-airport-finder" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+                <button class="action-demo" type="button" data-video="assets/demos/04_Waypoint_Airport_Finder_Demo.mp4" data-title="Waypoint Airport Finder — Streamlit & FastAPI Demo">▶ Watch Demo Video</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Computer Graphics -->
+          <article class="project-card reveal" data-category="cv">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/computer-graphics.svg" alt="Interactive Pygame and OpenGL Computer Graphics suite" loading="lazy" width="1200" height="675">
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Graphics &amp; Math · Python</span><span>Academic Project</span></div>
+              <h3>Interactive Computer Graphics Engine</h3>
+              <p>Unified Pygame + PyOpenGL application implementing 10 core computer graphics pipelines — 2D/3D affine transformations, camera motion, arbitrary-line reflections, and real-time interactive parameter controls.</p>
+              <div class="chips">
+                <span class="tag">Python</span>
+                <span class="tag">PyOpenGL</span>
+                <span class="tag">Pygame</span>
+                <span class="tag">NumPy</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmedsameh123-hub/Computer_Graphics_project" target="_blank" rel="noreferrer">GitHub Repo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Responsive Web & API Suite -->
+          <article class="project-card reveal" data-category="fullstack">
+            <div class="project-cover-wrap">
+              <img class="project-cover" src="assets/projects/web-suite.svg" alt="Responsive Web and JavaScript ES6 API suite" loading="lazy" width="1200" height="675">
+              <button class="demo-pill-overlay" type="button" data-video="assets/demos/05_Web_FrontEnd_Projects_Reel.mp4" data-title="Front-End & API Web Projects — Live Showcase Reel">▶ Watch Live Reel</button>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Front-End &amp; REST APIs</span><span>18-Week Foundation</span></div>
+              <h3>Responsive Web &amp; ES6 API Suite</h3>
+              <p>Collection of interactive web applications built across 18 weeks of intensive training: <strong>MovieBox</strong> (TMDB API), <strong>OOP Online Store</strong> (ES6 modules &amp; cart state), <strong>Facebook CRUD Feed</strong> (JSONPlaceholder), plus responsive SaaS landing pages (Easybank, Fiber, Pod).</p>
+              <div class="chips">
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">JavaScript ES6+</span>
+                <span class="tag">Fetch API</span>
+                <span class="tag">OOP</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/ahmedsameh123-hub/MovieBox-movie-" target="_blank" rel="noreferrer">MovieBox ↗</a>
+                <a href="https://github.com/ahmedsameh123-hub/Online-Store" target="_blank" rel="noreferrer">OOP Store ↗</a>
+                <a href="https://github.com/ahmedsameh123-hub/Facebook-Posts-Feed" target="_blank" rel="noreferrer">Social Feed ↗</a>
+                <button class="action-demo" type="button" data-video="assets/demos/05_Web_FrontEnd_Projects_Reel.mp4" data-title="Front-End & API Web Projects — Live Showcase Reel">▶ Watch Reel</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="more-projects reveal">
+          <h3>Additional AI, Big Data &amp; Engineering Repositories</h3>
+          <div class="text-projects">
+            <a href="https://github.com/ahmedsameh123-hub/Ahmed-Sameh-NTI" target="_blank" rel="noreferrer">NTI Python &amp; AI App ↗</a>
+            <a href="https://github.com/ahmedsameh123-hub/GP_TrainMate" target="_blank" rel="noreferrer">TrainMate ML &amp; Backend Archive ↗</a>
+            <a href="https://github.com/ahmedsameh123-hub/Work3_AAZ" target="_blank" rel="noreferrer">Collaborative Web Engineering (Work3_AAZ) ↗</a>
+            <a href="https://github.com/ahmedsameh123-hub/Registration_Form-Login_System-Email_Notifications" target="_blank" rel="noreferrer">Regex Auth &amp; Email Notifications ↗</a>
+            <span class="repo-note">Hadoop MapReduce Log Analyzer (Local Python Mapper/Reducer)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== EXPERIENCE & EDUCATION ===== -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Experience &amp; education</span>
+          <h2>Intensive AI training, internships &amp; academic foundation.</h2>
+          <p class="section-intro">Hands-on programs bridging deep learning, computer vision, big data, and modern web engineering.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Jul – Oct 2026</span>
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <h3>Computer Vision &amp; LLM Engineering Trainee (Hire Ready)</h3>
+              <span class="org">National Telecommunication Institute (NTI) &amp; MCIT · 540 Hours · Score: 93%</span>
+              <p>Intensive 4-month program covering CNNs, object detection, tracking, segmentation, vision deployment/MLOps, Transformers, LLM fine-tuning, multimodal RAG, and agent automation, culminating in the FramePilot &amp; Zoo Multimodal CRAG systems.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Aug 2025</span>
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <h3>Big Data Analysis Trainee</h3>
+              <span class="timeline-marker-sub"></span>
+              <span class="org">NTI &amp; ITIDA · 120 Hours (90h Technical + 30h Freelancing) · Score: 88.5%</span>
+              <p>Built Python data workflows, MapReduce log-processing pipelines (<code class="mono">mapper.py</code> / <code class="mono">reducer.py</code>), and big data architectures across Ubuntu/Linux &amp; VMware environments alongside HCIA-Big Data training.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Jul – Aug 2025</span>
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <h3>Summer Intern — "The Green Leap"</h3>
+              <span class="org">Commercial International Bank (CIB Egypt) · In partnership with IFC, SAS &amp; Frankfurt School</span>
+              <p>Completed CIB's selective summer internship program focused on sustainability, ESG analytics, data-driven decision making, and enterprise innovation.</p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-date">Apr – Oct 2024</span>
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <h3>Front-End Development Trainee (Diploma)</h3>
+              <span class="org">MEC Academy · Online 128</span>
+              <p>18-week practical front-end engineering track building 19+ responsive web projects across HTML5, CSS3, ES6+ JavaScript, Fetch APIs, OOP architecture, and React.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="education-card reveal">
+          <div>
+            <h3>B.Sc. in Computer Science — Computer Vision Specialization</h3>
+            <p>Galala University, Egypt · Class of June 2026 · Graduation Project: TrainMate (AI Smart Gym Assistant)</p>
+          </div>
+          <span class="education-badge">Computer Vision Track · 2026</span>
+        </div>
+
+        <div class="coursework-card reveal">
+          <h3>Relevant University Coursework</h3>
+          <p>Computer Vision · Image Processing · Deep Learning · Machine Learning · Artificial Intelligence · Algorithms &amp; Data Structures · Software Engineering · Database Systems · Computer Graphics · Operating Systems · Computer Networks · Object-Oriented Programming</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Verified credentials</span>
+          <h2>16 Certifications &amp; Badges.</h2>
+          <p class="section-intro">Every certificate below is verified and viewable directly — click <strong>View Certificate</strong> on any card.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter certifications">
+          <button class="filter-btn cert-filter active" data-cert-filter="all" type="button">All (16)</button>
+          <button class="filter-btn cert-filter" data-cert-filter="ai" type="button">AI, Deep Learning &amp; CV</button>
+          <button class="filter-btn cert-filter" data-cert-filter="data" type="button">Big Data, Cloud &amp; Analytics</button>
+          <button class="filter-btn cert-filter" data-cert-filter="eng" type="button">Web, Innovation &amp; Leadership</button>
+        </div>
+
+        <div class="certs-grid" id="certs-grid">
+          <!-- Injected cleanly by app.js from verified registry -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <span class="eyebrow">Let’s work together</span>
+          <h2>Looking for an AI &amp; Computer Vision Engineer?</h2>
+          <p class="section-intro">
+            Based in El Shorouk, Cairo — open to full-time, internship, remote, hybrid, and international opportunities. Reach out directly or download my CV and complete portfolio PDF.
+          </p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=ahmedbsameh.zo%40gmail.com&amp;su=AI%20Engineering%20Opportunity" target="_blank" rel="noreferrer">Email Ahmed · Gmail ↗</a>
+            <a class="button button-secondary" href="https://wa.me/201273924810" target="_blank" rel="noreferrer">WhatsApp (+20 127 392 4810) ↗</a>
+            <a class="button button-secondary" href="assets/cv/Ahmed_Sameh_Portfolio_Complete.pdf" target="_blank" rel="noreferrer">Portfolio PDF ↓</a>
+          </div>
+          <p class="contact-email mono" id="contact-email">ahmedbsameh.zo@gmail.com</p>
+          <div class="email-tools">
+            <button id="copy-email" type="button">Copy email address</button>
+            <button id="copy-phone" type="button">Copy phone (+20 127 392 4810)</button>
+            <a href="mailto:ahmedbsameh.zo@gmail.com?subject=AI%20Engineering%20Opportunity">Open email app ↗</a>
+          </div>
+          <p class="email-status" id="email-status" role="status"></p>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/ahmedsameh115/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/ahmedsameh123-hub" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href="assets/cv/Ahmed_Sameh_Basuny_CV.pdf" target="_blank" rel="noreferrer">Resume / CV (PDF) ↗</a>
+            <a href="assets/cv/Ahmed_Sameh_Cover_Letter.pdf" target="_blank" rel="noreferrer">Cover Letter (PDF) ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>© <span id="year">2026</span> Ahmed Sameh Basuny · AI &amp; Computer Vision Engineer</span>
+      <span>El Shorouk, Cairo, Egypt</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Media & Certificate Modal -->
+  <div class="modal-backdrop" id="media-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modal-title">Preview</h3>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

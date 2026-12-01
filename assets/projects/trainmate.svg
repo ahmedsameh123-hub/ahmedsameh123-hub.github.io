@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <rect x="36" y="34" width="1128" height="607" rx="26" fill="#0b1220" fill-opacity="0.65" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="34" rx="17" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.45"/>
+  <circle cx="84" cy="81" r="5" fill="#10b981"/>
+  <text x="100" y="86" fill="#10b981" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">ON-DEVICE EDGE AI + FLUTTER</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">TrainMate · AI Smart Gym Assistant</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">Google ML Kit Pose (33 Landmarks) · BiLSTM TFLite · FSM Form Coaching · Groq Coach</text>
+  <g>
+      <rect x="64" y="232" width="248" height="115" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="232" width="6" height="115" rx="3" fill="#10b981"/>
+      <text x="296" y="258" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FLUTTER</text>
+      <text x="86" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Phone Camera</text>
+      <text x="86" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Live 30fps stream</text>
+      <text x="86" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Google ML Kit 33 keypoints</text>
+    </g><path d="M 312 289 L 352 289" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="352" cy="289" r="4.5" fill="#10b981"/><g>
+      <rect x="352" y="232" width="260" height="115" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="352" y="232" width="6" height="115" rx="3" fill="#38bdf8"/>
+      <text x="596" y="258" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">ON-DEVICE</text>
+      <text x="374" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">BiLSTM TFLite</text>
+      <text x="374" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">22 features x 30 frames</text>
+      <text x="374" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Auto exercise classification</text>
+    </g><path d="M 612 289 L 652 289" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="652" cy="289" r="4.5" fill="#38bdf8"/><g>
+      <rect x="652" y="232" width="248" height="115" rx="16" fill="#111c33" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="652" y="232" width="6" height="115" rx="3" fill="#f59e0b"/>
+      <text x="884" y="258" text-anchor="end" fill="#f59e0b" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FEEDBACK</text>
+      <text x="674" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Rep & Form FSM</text>
+      <text x="674" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Joint-angle state machine</text>
+      <text x="674" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Real-time fault alerts</text>
+    </g><path d="M 900 289 L 940 289" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="940" cy="289" r="4.5" fill="#f59e0b"/><g>
+      <rect x="940" y="232" width="196" height="115" rx="16" fill="#111c33" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="940" y="232" width="6" height="115" rx="3" fill="#a855f7"/>
+      <text x="1120" y="258" text-anchor="end" fill="#a855f7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">BACKEND</text>
+      <text x="962" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">FastAPI + Groq</text>
+      <text x="962" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">JWT REST + SQLite</text>
+      <text x="962" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">AI Coach & Reports</text>
+    </g><g>
+      <rect x="64" y="392" width="520" height="184" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="392" width="6" height="184" rx="3" fill="#10b981"/>
+      <text x="568" y="418" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">BIOMECHANICS</text>
+      <text x="86" y="428" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">4 End-to-End Supported Movements</text>
+      <text x="86" y="456" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Squat · Push-Up · Shoulder Press · Barbell Biceps Curl</text>
+      <text x="86" y="478" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Detects hip sag/pike, shallow squat, torso lean, elbow flare & lockout</text>
+    </g><g>
+      <rect x="620" y="392" width="516" height="184" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="620" y="392" width="6" height="184" rx="3" fill="#38bdf8"/>
+      <text x="1120" y="418" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">FULL-STACK</text>
+      <text x="642" y="428" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Bilingual Mobile Product (EN / AR)</text>
+      <text x="642" y="456" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Workout plan templates · Before/after MediaPipe body progress</text>
+      <text x="642" y="478" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Speech-to-text chatbot grounded in user plans & workout telemetry</text>
+    </g>
+</svg>

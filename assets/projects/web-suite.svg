@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <rect x="36" y="34" width="1128" height="607" rx="26" fill="#0b1220" fill-opacity="0.65" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="34" rx="17" fill="#6366f1" fill-opacity="0.14" stroke="#6366f1" stroke-opacity="0.45"/>
+  <circle cx="84" cy="81" r="5" fill="#6366f1"/>
+  <text x="100" y="86" fill="#6366f1" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">FRONT-END & API SHOWCASE</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Responsive Web & ES6 API Suite</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">MovieBox (TMDB API) · OOP Online Store · Facebook CRUD Feed · Easybank · Fiber · Pod</text>
+  <g>
+      <rect x="64" y="250" width="330" height="145" rx="16" fill="#111c33" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="250" width="6" height="145" rx="3" fill="#f43f5e"/>
+      <text x="378" y="276" text-anchor="end" fill="#f43f5e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">API</text>
+      <text x="86" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">MovieBox · TMDB API</text>
+      <text x="86" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Async fetch, trending/top-rated</text>
+      <text x="86" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">dynamic search & detail views</text>
+    </g><g>
+      <rect x="435" y="250" width="330" height="145" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="435" y="250" width="6" height="145" rx="3" fill="#10b981"/>
+      <text x="749" y="276" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">OOP JS</text>
+      <text x="457" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">OOP Online Store</text>
+      <text x="457" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">ES6 modules, inheritance,</text>
+      <text x="457" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">cart state & live totals</text>
+    </g><g>
+      <rect x="806" y="250" width="330" height="145" rx="16" fill="#111c33" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="806" y="250" width="6" height="145" rx="3" fill="#6366f1"/>
+      <text x="1120" y="276" text-anchor="end" fill="#6366f1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">UI / CSS</text>
+      <text x="828" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Landing & Social UIs</text>
+      <text x="828" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Facebook CRUD feed, Easybank,</text>
+      <text x="828" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Fiber SaaS & Pod responsive</text>
+    </g><g>
+      <rect x="64" y="430" width="1072" height="125" rx="16" fill="#111c33" stroke="#6366f1" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="430" width="6" height="125" rx="3" fill="#6366f1"/>
+      <text x="1120" y="456" text-anchor="end" fill="#6366f1" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PORTFOLIO</text>
+      <text x="86" y="466" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">18-Week MEC Academy Front-End Foundation</text>
+      <text x="86" y="494" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">19+ practical web builds progressing from semantic HTML5 & Flexbox/Grid to async Fetch APIs, Regex validation, and React</text>
+      <text x="86" y="516" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">All 6 flagship web demos live-hosted & recorded</text>
+    </g>
+</svg>

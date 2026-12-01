@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <rect x="36" y="34" width="1128" height="607" rx="26" fill="#0b1220" fill-opacity="0.65" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="34" rx="17" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.45"/>
+  <circle cx="84" cy="81" r="5" fill="#38bdf8"/>
+  <text x="100" y="86" fill="#38bdf8" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">8-STAGE GPU PIPELINE</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">FramePilot · AI Multi-Camera Director</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">2-4 Camera Sync · Speaker Grounding · Shot Scoring · Qwen3-8B Editor Agent</text>
+  <g>
+      <rect x="64" y="232" width="240" height="110" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="232" width="6" height="110" rx="3" fill="#38bdf8"/>
+      <text x="288" y="258" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">INGEST</text>
+      <text x="86" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">1. Audio & Sync</text>
+      <text x="86" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Cross-correlation offset</text>
+      <text x="86" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">1080p @ 30fps aligned</text>
+    </g><path d="M 304 287 L 344 287" stroke="#38bdf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="344" cy="287" r="4.5" fill="#38bdf8"/><g>
+      <rect x="344" y="232" width="248" height="110" rx="16" fill="#111c33" stroke="#818cf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="344" y="232" width="6" height="110" rx="3" fill="#818cf8"/>
+      <text x="576" y="258" text-anchor="end" fill="#818cf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">PERCEIVE</text>
+      <text x="366" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">2. Vision & Audio AI</text>
+      <text x="366" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">YOLO11 + MediaPipe lip</text>
+      <text x="366" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Silero VAD + faster-whisper</text>
+    </g><path d="M 592 287 L 632 287" stroke="#818cf8" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="632" cy="287" r="4.5" fill="#818cf8"/><g>
+      <rect x="632" y="232" width="244" height="110" rx="16" fill="#111c33" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="632" y="232" width="6" height="110" rx="3" fill="#c084fc"/>
+      <text x="860" y="258" text-anchor="end" fill="#c084fc" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DIRECT</text>
+      <text x="654" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">3. Scene & Scorer</text>
+      <text x="654" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Qwen3-VL 5s scene mode</text>
+      <text x="654" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">0.1s shot score + split screen</text>
+    </g><path d="M 876 287 L 916 287" stroke="#c084fc" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="916" cy="287" r="4.5" fill="#c084fc"/><g>
+      <rect x="916" y="232" width="220" height="110" rx="16" fill="#111c33" stroke="#34d399" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="916" y="232" width="6" height="110" rx="3" fill="#34d399"/>
+      <text x="1120" y="258" text-anchor="end" fill="#34d399" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">AGENT</text>
+      <text x="938" y="268" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">4. Editor Agent</text>
+      <text x="938" y="296" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Qwen3-8B + bge-m3 RAG</text>
+      <text x="938" y="318" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">AR/EN chat & reels</text>
+    </g><g>
+      <rect x="64" y="388" width="528" height="190" rx="16" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="388" width="6" height="190" rx="3" fill="#38bdf8"/>
+      <text x="576" y="414" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">OUTPUTS</text>
+      <text x="86" y="424" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Director Switching Rules & Export</text>
+      <text x="86" y="452" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Min-shot 2s · New-speaker cut · 15s variety · Pause trim · Cold open</text>
+      <text x="86" y="474" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Exports: 16:9 & 9:16 Highlights · Bilingual Captions · Premiere XML/EDL · 85-92% Speaker Coverage</text>
+    </g><g>
+      <rect x="632" y="388" width="504" height="190" rx="16" fill="#111c33" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="632" y="388" width="6" height="190" rx="3" fill="#a855f7"/>
+      <text x="1120" y="414" text-anchor="end" fill="#a855f7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">WEB UI</text>
+      <text x="654" y="424" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Resumable FastAPI + SQLite Studio</text>
+      <text x="654" y="452" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">File-contracted pipeline · Live 8-stage progress · Version history</text>
+      <text x="654" y="474" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Interactive timeline, speaker talk-share analytics & natural-language clip cuts</text>
+    </g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080d1a"/>
+      <stop offset="55%" stop-color="#0d1526"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.18" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.85" cy="0.8" r="0.55">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow1)"/>
+  <rect width="1200" height="675" fill="url(#glow2)"/>
+  <rect x="36" y="34" width="1128" height="607" rx="26" fill="#0b1220" fill-opacity="0.65" stroke="#94a3b8" stroke-opacity="0.16"/>
+  <rect x="64" y="64" width="290" height="34" rx="17" fill="#06b6d4" fill-opacity="0.14" stroke="#06b6d4" stroke-opacity="0.45"/>
+  <circle cx="84" cy="81" r="5" fill="#06b6d4"/>
+  <text x="100" y="86" fill="#06b6d4" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">FASTAPI + STREAMLIT + MCP</text>
+  <text x="64" y="148" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Waypoint · Global Airport Finder</text>
+  <text x="64" y="184" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="19" font-weight="500">Open-Data Airport Discovery · Trip Comparison · Geospatial Radius Search · MCP Server</text>
+  <g>
+      <rect x="64" y="250" width="250" height="125" rx="16" fill="#111c33" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="250" width="6" height="125" rx="3" fill="#06b6d4"/>
+      <text x="298" y="276" text-anchor="end" fill="#06b6d4" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DATA</text>
+      <text x="86" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">OurAirports Data</text>
+      <text x="86" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Auto-cached CSV refresh</text>
+      <text x="86" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">IATA / ICAO / City / Coords</text>
+    </g><path d="M 314 312 L 354 312" stroke="#06b6d4" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="354" cy="312" r="4.5" fill="#06b6d4"/><g>
+      <rect x="354" y="250" width="250" height="125" rx="16" fill="#111c33" stroke="#10b981" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="354" y="250" width="6" height="125" rx="3" fill="#10b981"/>
+      <text x="588" y="276" text-anchor="end" fill="#10b981" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">REST API</text>
+      <text x="376" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">FastAPI Service</text>
+      <text x="376" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Validated REST endpoints</text>
+      <text x="376" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">/trips/suggest & /nearby</text>
+    </g><path d="M 604 312 L 644 312" stroke="#10b981" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="644" cy="312" r="4.5" fill="#10b981"/><g>
+      <rect x="644" y="250" width="240" height="125" rx="16" fill="#111c33" stroke="#f43f5e" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="644" y="250" width="6" height="125" rx="3" fill="#f43f5e"/>
+      <text x="868" y="276" text-anchor="end" fill="#f43f5e" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">DASHBOARD</text>
+      <text x="666" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Streamlit Map UI</text>
+      <text x="666" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Interactive airport cards</text>
+      <text x="666" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Side-by-side trip shortlist</text>
+    </g><path d="M 884 312 L 924 312" stroke="#f43f5e" stroke-width="2.2" stroke-dasharray="5 4" opacity="0.75"/><circle cx="924" cy="312" r="4.5" fill="#f43f5e"/><g>
+      <rect x="924" y="250" width="212" height="125" rx="16" fill="#111c33" stroke="#a855f7" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="924" y="250" width="6" height="125" rx="3" fill="#a855f7"/>
+      <text x="1120" y="276" text-anchor="end" fill="#a855f7" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">MCP</text>
+      <text x="946" y="286" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">MCP Server</text>
+      <text x="946" y="314" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">TypeScript AI tool bridge</text>
+      <text x="946" y="336" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Docker & CI ready</text>
+    </g><g>
+      <rect x="64" y="420" width="1072" height="140" rx="16" fill="#111c33" stroke="#06b6d4" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="64" y="420" width="6" height="140" rx="3" fill="#06b6d4"/>
+      <text x="1120" y="446" text-anchor="end" fill="#06b6d4" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">INFRA</text>
+      <text x="86" y="456" fill="#f1f5f9" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700">Zero-Key Production Engineering</text>
+      <text x="86" y="484" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="14">Docker Compose multi-service setup, pytest CI workflow, and Model Context Protocol integration for AI assistants</text>
+      <text x="86" y="506" fill="#64748b" font-family="Inter, Segoe UI, sans-serif" font-size="13">Powered by open aviation datasets with clean Pydantic validation</text>
+    </g>
+</svg>
